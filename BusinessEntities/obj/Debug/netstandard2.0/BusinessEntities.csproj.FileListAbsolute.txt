@@ -1,0 +1,13 @@
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/bin/Debug/netstandard2.0/BusinessEntities.deps.json
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/bin/Debug/netstandard2.0/BusinessEntities.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/bin/Debug/netstandard2.0/BusinessEntities.pdb
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/bin/Debug/netstandard2.0/Common.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/bin/Debug/netstandard2.0/Common.pdb
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.csproj.AssemblyReference.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.AssemblyInfoInputs.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.AssemblyInfo.cs
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.csproj.CoreCompileInputs.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/Business.AB0907CC.Up2Date
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/BusinessEntities/obj/Debug/netstandard2.0/BusinessEntities.pdb

@@ -1,0 +1,15 @@
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/Data.deps.json
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/Data.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/Data.pdb
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/BusinessEntities.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/Common.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/BusinessEntities.pdb
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/bin/Debug/netstandard2.0/Common.pdb
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.csproj.AssemblyReference.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.AssemblyInfoInputs.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.AssemblyInfo.cs
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.csproj.CoreCompileInputs.cache
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.csproj.Up2Date
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.dll
+/Users/balajidamodaran/Downloads/sample-project-main/SampleProject/Data/obj/Debug/netstandard2.0/Data.pdb
